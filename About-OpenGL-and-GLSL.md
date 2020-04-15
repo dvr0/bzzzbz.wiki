@@ -38,5 +38,7 @@ To utilise GPU acceleration on the Raspberry Pi and avoid extremely poor perform
 ```
 sudo apt-get install raspberrypi-kernel-headers freeglut3 freeglut3-dev libgl1-mesa-dev libglew-dev 
 ```
-on Debian based distributions.
+on Debian based distributions. Note that the kernel headers can take a long time to install, but are clearly not needed on desktop implementations. 
+
+
 
