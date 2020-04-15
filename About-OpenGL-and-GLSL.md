@@ -1,4 +1,4 @@
-BZZZBZ uses OpenGL ES 2.0 to render 2D vector graphics. The required 
+BZZZBZ uses OpenGL ES 2.0 to render 2D vector graphics.
 
 Documentation is provided by Khronos Group at the appropriate [reference pages](https://www.khronos.org/registry/OpenGL-Refpages/es2.0/). OpenGL ES is used to create a windowing context and perform related tasks while the graphics are created solely by using fragment shaders written in GLSL, a C-style shading language developed for OpenGL. Introductory resources for OpenGL (ES) 2.0 and GLSL can be found [here](https://en.wikibooks.org/wiki/OpenGL_Programming). 
 
@@ -34,5 +34,9 @@ void main( void ) {
 }
 ```
 
-To utilise GPU acceleration on the Raspberry Pi, Fake (or Full) KMS must be turned on using `raspi-config`
+To utilise GPU acceleration on the Raspberry Pi and avoid extremely poor performance, Fake (or Full) KMS must be turned on using `sudo raspi-config`. Required third-party libraries can be installed using:
+```
+sudo apt-get install raspberrypi-kernel-headers freeglut3 freeglut3-dev libgl1-mesa-dev libglew-dev 
+```
+on Debian based distributions.
 
