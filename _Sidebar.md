@@ -1,6 +1,10 @@
-* [Documentation v1.0](https://github.com/daviderovell0/bzzzbz/wiki)
+* [Home - v1.0](https://github.com/daviderovell0/bzzzbz/wiki)
 * [Getting Started](https://github.com/daviderovell0/bzzzbz/wiki/Getting-Started)
-* [About OpenGL and GLSL](https://github.com/daviderovell0/bzzzbz/wiki/About-OpenGL-and-GLSL)
-* Technical specifications
-  * Hardware
-  * Software
+* [User Guide](https://github.com/daviderovell0/bzzzbz/wiki/User-Guide)
+  * [About OpenGL and GLSL](https://github.com/daviderovell0/bzzzbz/wiki/About-OpenGL-and-GLSL)
+* [Technical specifications](https://github.com/daviderovell0/bzzzbz/wiki/Technical-specifications-v1.0)
+  * [Design](https://github.com/daviderovell0/bzzzbz/wiki/Design)
+  * [Hardware](https://github.com/daviderovell0/bzzzbz/wiki/Hardware)
+  * [Software](https://github.com/daviderovell0/bzzzbz/wiki/Software)
+  * [Known Issues](https://github.com/daviderovell0/bzzzbz/wiki/Known-issues-v1.0)
+* [Additional Information](https://github.com/daviderovell0/bzzzbz/wiki/Additional-Information)
