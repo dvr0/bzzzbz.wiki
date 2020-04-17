@@ -1,0 +1,1 @@
+Describe the software subcomponents and routines with the aid of diagrams. We might need to divide this part in multiple pages.
