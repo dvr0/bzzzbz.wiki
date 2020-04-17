@@ -1,0 +1,3 @@
+- Jack client "hard start"
+- Code flexibility: we should be able to provide out-of-the-box parameters so that user can use those (or a subset) without having to modify the actual program. This concerns binding GLSL uniform and having to use them "actively" in the shader. (this might not be an issue more of an enhancement).
+- Hardware fragility
