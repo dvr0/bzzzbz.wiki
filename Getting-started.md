@@ -16,7 +16,7 @@ Clone this repository in your local environment:
 foo@bar:~$ git clone https://github.com/daviderovell0/bzzzbz
 foo@bar:~$ cd bzzzbz
 ```
-A number of packages need to be installed prior installation. The quickest way is through the `dependencies.sh` script in the repository. Make sure to update the package manager first:
+A number of packages need to be installed prior installation. The quickest way is through the `dependencies.sh` script in the repository (make sure to delete *raspberrypi-kernel-headers* if running on desktop). Make sure to update the package manager first:
 ```console
 foo@bar:~$ sudo apt-get update
 foo@bar:~$ sudo sh dependencies.sh
@@ -30,7 +30,7 @@ Add the FFT library to your system (original repo: [kiss-fft](https://github.com
 foo@bar:~$ cd kiss-fft
 foo@bar:~$ cmake . 
 foo@bar:~$ make
-foo@bar:~$ make install
+foo@bar:~$ sudo make install
 ```
 ## Raspberry Pi only: enable GPU accelerated openGL graphics
 Run the following: 
