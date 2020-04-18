@@ -6,10 +6,13 @@ The **bzzzbz** prototype (v1.0) uses a Raspberry Pi 3B+ as core of the system to
 ### Audio interface
 The audio interface uses the [WM8731](https://www.cirrus.com/products/wm8731/) audio CODEC to perform analogue to digital conversion to the incoming audio signal (line input). The chip also provides headphones/line outputs that allow our prototype to have an audio output together with the generated visuals. Furthermore, the Linux kernel (v4.19) in the Raspbian OS comes with an integrated [driver](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/tree/sound/soc/codecs?h=v4.19.116) for the WM8731 so that the chip can be configured and used directly from the Raspberry Pi.
 
-The chip is mounted on a breakout board in order to be connected to the Raspberry Pi header pins. the schematic for the breakout board is shown in the figure below:
+The chip is mounted on a breakout board in order to be connected to the Raspberry Pi header pins. The schematic for the breakout board is shown in the figure below:
 ![Audio breakout board](https://github.com/daviderovell0/bzzzbz/blob/release_1.0/media/wm8731-breakout.svg)
-### Controls interface
 
+
+The schematic and PCB files can be found in the hardware folder in the main repository under *wm8731-breakout*.
+### Controls interface
+![Controls breakout board](https://github.com/daviderovell0/bzzzbz/blob/release_1.0/media/mcp3008_breakout_schematic.png)
 ### Connecting everything together
 
 
