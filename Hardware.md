@@ -46,9 +46,12 @@ Then connect the VDD/VDDA from the audio breakout to 3.3V, 5V to the power lines
 ### Raspberry Pi configuration
 Flash the SD card with the latest [Raspbian](https://www.raspberrypi.org/downloads/raspbian) distribution (choose the version without the GUI as it would introduces several issues and latencies in the software).
 
-
-
-
+Log in and edit the `/boot/config.txt` with replacing the following line:
+```
+#dtparam-audio=on <-- comment this out
+dtoverlay=audioinjector-wm8731-audio
+```
+The audio codec is now configured. Reboot the system and run `sudo alsamixer`. If the hardware was assembled correctly you should see the mixer interface displaying the WM8731 configuration options. Enable the `Line In input`, `Output Mixer Line Bypass` and `Capture - Line in`. The system is now fully configured for the software, visit the [Getting started](https://github.com/daviderovell0/bzzzbz/wiki/Getting-Started) page to start making some **bzzzbz** visuals. 
 
 ## Future objectives
 The current prototype can be used for demonstration and testing purposes due to t. It is however very fragile and introduces several latencies and faults in the system (such as SPI/I2S long cables). Our objective is to develop a finished prototyped box and compact surface-mount pi-hat for the next release. Meanwhile you can still start playing and experimenting with this easy-to-assemble prototype.
