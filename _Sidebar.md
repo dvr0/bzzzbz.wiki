@@ -7,4 +7,5 @@
   * [Hardware](https://github.com/daviderovell0/bzzzbz/wiki/Hardware)
   * [Software](https://github.com/daviderovell0/bzzzbz/wiki/Software)
   * [Known Issues](https://github.com/daviderovell0/bzzzbz/wiki/Known-issues-v1.0)
+* [Evaluation](https://github.com/daviderovell0/bzzzbz/wiki/Evaluation)
 * [Additional Information](https://github.com/daviderovell0/bzzzbz/wiki/Additional-Information)
