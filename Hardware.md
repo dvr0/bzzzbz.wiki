@@ -8,13 +8,23 @@ The audio interface uses the [WM8731](https://www.cirrus.com/products/wm8731/) a
 
 The chip is mounted on a breakout board in order to be connected to the Raspberry Pi header pins. The schematic for the breakout board is shown in the figure below:
 ![Audio breakout board](https://github.com/daviderovell0/bzzzbz/blob/release_1.0/media/wm8731-breakout.svg)
+The board uses decoupling capacitors to protect the analogue inputs and the power lines as advised in the codec datasheet. A 12MHz crystal was connected to the XTO/MCLK inputs of the chip enabling it as a master clocking source (with the raspberry Pi consequently acting as a slave). These inputs can be also left disconnected for the chip to receive the clock from the Raspberry Pi, the two configurations are interchangeable. Standard PCB 2.54mm headers are used for power and wired connection to the Raspberry Pi. The line and headphones connections use stereo 3.5mm jack sockets. The final breakout board is shown below.
+
+picture here
 
 
 The schematic and PCB files can be found in the hardware folder in the main repository under *wm8731-breakout*.
 ### Controls interface
+The control interface consists of 3 potentiometers connected to the MCP3008 multi-channel ADC converter. The chip is then connected to the Raspberry Pi via jumper cables, where the values of the incoming potentiometers are read through SPI communication. A schematic of the control breakout board is shown below.  
 ![Controls breakout board](https://github.com/daviderovell0/bzzzbz/blob/release_1.0/media/mcp3008_breakout_schematic.png)
+Due to the current emergency lockdown, the breakout board could not be completed before the release date. The PCB files are therefore missing. However, the same result can be achieved with a breadboard! The picture below shows a reproduction of the schematic on breadboard.
+
+picture here
+
+
+The schematic  can be found in the hardware folder in the main repository under *mcp3008-breakout*.
 ### Connecting everything together
 
 
-
-(say that a finished prototyped box and compact surface-mount pi-hat will be developed when the current restriction mesures are over).
+## Future objectives
+The current prototype can be used for demonstration and testing purposes due to t. It is however very fragile and introduces several latencies and faults in the system (such as SPI/I2S long cables). Our objective is to develop a finished prototyped box and compact surface-mount pi-hat for the next release. You can start playing and experimenting with 
