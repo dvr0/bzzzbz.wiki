@@ -22,5 +22,22 @@ foo@bar:~$ sudo apt-get update
 foo@bar:~$ sudo sh dependencies.sh
 ```
 If you want to install package dependencies manually, the list below provides information on the external packages:
-- *OpenGL libraries*
-## Build
+- *OpenGL libraries for graphics generation*: freeglut3, freeglut3-dev, libgl1-mesa-dev, mesa-common-dev, libglew-dev, raspberrypi-kernel-headers
+- *JACK audio for audio acquisition and processing*: jackd2, libjack-jackd2-dev
+- *Xorg windowing system to interface with the display hardware*: xorg
+Add the FFT library to your system (original repo: [kiss-fft](https://github.com/berndporr/kiss-fft), credits to Dr. Bernd Porr):
+```console
+foo@bar:~$ cd kiss-fft
+foo@bar:~$ cmake . 
+foo@bar:~$ make
+foo@bar:~$ make install
+```
+## Raspberry Pi only: enable GPU accelerated openGL graphics
+Run the following: 
+```console
+foo@bar:~$ sudo raspi-config
+```
+Navigate to *Advanced Options* - *GL Driver* - *GL (Fake KMS)*, select *Enable* and reboot.
+
+***
+You are now ready to **bzzzbz**! Check out the user guide to run and play with visuals.
