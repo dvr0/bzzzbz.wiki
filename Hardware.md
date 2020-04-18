@@ -24,7 +24,9 @@ picture here
 
 The schematic  can be found in the hardware folder in the main repository under *mcp3008-breakout*.
 ### Connecting everything together
+When all the subsystems are assembled, the connectors on both boards can be connected to the Raspberry Pi header according to the following table:
+
 
 
 ## Future objectives
-The current prototype can be used for demonstration and testing purposes due to t. It is however very fragile and introduces several latencies and faults in the system (such as SPI/I2S long cables). Our objective is to develop a finished prototyped box and compact surface-mount pi-hat for the next release. You can start playing and experimenting with 
+The current prototype can be used for demonstration and testing purposes due to t. It is however very fragile and introduces several latencies and faults in the system (such as SPI/I2S long cables). Our objective is to develop a finished prototyped box and compact surface-mount pi-hat for the next release. Meanwhile you can still start playing and experimenting with this easy-to-assemble prototype.
