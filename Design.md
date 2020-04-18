@@ -14,3 +14,4 @@ As a musician I want to experiment with the interaction of audio visuals
 ## Functional and non-functional requirements
 
 # bzzzbz design objectives
+* Hardware as expressive as possible
