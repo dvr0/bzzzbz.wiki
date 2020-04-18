@@ -24,7 +24,29 @@ picture here
 
 The schematic  can be found in the hardware folder in the main repository under *mcp3008-breakout*.
 ### Connecting everything together
-When all the subsystems are assembled, the connectors on both boards can be connected to the Raspberry Pi header according to the following table:
+When all the subsystems are assembled, the connectors on both boards can be connected to the Raspberry Pi header according to the following table using jumper cables:
+| WM8731 pin # | MCP3008 pin # | Raspberry Pi pin |
+|--------------|:-------------:|-----------------:|
+| 2            | -             | GND              |
+| 3            | -             | 12               |
+| 4            | -             | 40               |
+| 5            | -             | 35               |
+| 6            | -             | 20               |
+| 7            | -             | 35               |
+| 21           | -             | GND              |
+| 22           | -             | GND              |
+| 23           | -             | 3                |
+| 24           | -             | 5                |
+| -            | 10            | 24               |
+| -            | 11            | 19               |
+| -            | 12            | 21               |
+| -            | 13            | 23               |
+
+Then connect the VDD/VDDA from the audio breakout to 3.3V, 5V to the power lines in the control breakout breadboard, grounds accordingly. The hardware prototype is now ready, following section briefly describes how to configure the Raspberry Pi to communicate with the hardware.
+### Raspberry Pi configuration
+Flash the SD card with the latest [Raspbian](https://www.raspberrypi.org/downloads/raspbian) distribution (choose the version without the GUI as it would introduces several issues and latencies in the software).
+
+
 
 
 
