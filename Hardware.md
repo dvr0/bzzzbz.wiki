@@ -10,17 +10,16 @@ The chip is mounted on a breakout board in order to be connected to the Raspberr
 ![Audio breakout board](https://github.com/daviderovell0/bzzzbz/blob/release_1.0/media/wm8731-breakout.svg)
 The board uses decoupling capacitors to protect the analogue inputs and the power lines as advised in the codec datasheet. A 12MHz crystal was connected to the XTO/MCLK inputs of the chip enabling it as a master clocking source (with the raspberry Pi consequently acting as a slave). These inputs can be also left disconnected for the chip to receive the clock from the Raspberry Pi, the two configurations are interchangeable. Standard PCB 2.54mm headers are used for power and wired connection to the Raspberry Pi. The line and headphones connections use stereo 3.5mm jack sockets. The final breakout board is shown below.
 
-picture here
 
+![Audio breakout board](https://github.com/daviderovell0/bzzzbz/media/audio_breakout.jpg)
 
 The schematic and PCB files can be found in the hardware folder in the main repository under *wm8731-breakout*.
 ### Controls interface
 The control interface consists of 3 potentiometers connected to the MCP3008 multi-channel ADC converter. The chip is then connected to the Raspberry Pi via jumper cables, where the values of the incoming potentiometers are read through SPI communication. A schematic of the control breakout board is shown below.  
-![Controls breakout board](https://github.com/daviderovell0/bzzzbz/blob/release_1.0/media/mcp3008_breakout_schematic.png)
+![Controls breakout board](https://github.com/daviderovell0/bzzzbz/media/mcp3008_breakout_schematic.png)
 Due to the current emergency lockdown, the breakout board could not be completed before the release date. The PCB files are therefore missing. However, the same result can be achieved with a breadboard! The picture below shows a reproduction of the schematic on breadboard.
 
-picture here
-
+![Controls breakout board](https://github.com/daviderovell0/bzzzbz/media/control_breakout.jpg)
 
 The schematic  can be found in the hardware folder in the main repository under *mcp3008-breakout*.
 ### Connecting everything together
@@ -43,6 +42,7 @@ When all the subsystems are assembled, the connectors on both boards can be conn
 | -            | 13            | 23               |
 
 Then connect the VDD/VDDA from the audio breakout to 3.3V, 5V to the power lines in the control breakout breadboard, grounds accordingly. The hardware prototype is now ready, following section briefly describes how to configure the Raspberry Pi to communicate with the hardware.
+![bzzzbz hardware prototype v1.0](https://github.com/daviderovell0/bzzzbz/media/hardware_prototype_full.jpg)
 ### Raspberry Pi configuration
 Flash the SD card with the latest [Raspbian](https://www.raspberrypi.org/downloads/raspbian) distribution (choose the version without the GUI as it would introduces several issues and latencies in the software).
 
