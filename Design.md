@@ -24,4 +24,4 @@ A digital audio-reactive video synth needs to meet the following functional requ
 While these criteria are essential the product also has to be portable, easy to set up and compact which satisfies the non-functional requirements.
 
 # bzzzbz design objectives
-* Hardware as expressive as possible
+* We want to provide different mappings with adjustable parameters that can be modified by an expressive control surface to enhance a live audio-visual performance. 
