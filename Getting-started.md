@@ -38,7 +38,7 @@ Run the following:
 ```console
 foo@bar:~$ sudo raspi-config
 ```
-Navigate to *Advanced Options* - *GL Driver* - *GL (Fake KMS)*, select *Enable*. In the same way, ,ake sure that  with SPI interface is also enabled. Reboot to apply changes.
+Navigate to *Advanced Options* - *GL Driver* - *GL (Fake KMS)*, select *Enable*. In the same way, make sure that the SPI interface is also enabled. Reboot to apply changes.
 
 ***
 You are now ready to **bzzzbz**! Check out the user guide to run and play with visuals.
