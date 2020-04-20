@@ -12,8 +12,8 @@ Unfortunately analog video-synths are !very! expensive (LZX) and require quite s
 ## Use-cases
 As a performer I want to express myself in the best way possible: Routing different control signals to the hardware allows for expressive control over audio and video. (Creating a filtersweep on a hand movement, glitchy visuals on the kick classics)
 
-As a musician I want to experiment with the interaction of audio visuals: Finding meaningful mappings between audio and visuals is not easy. Providing the tools and the environment to create mappings, however, leaves a lot of space for experimentating allowing each user to go as deep as they wish.
-...
+As a musician I want to experiment with the interaction of audio visuals: Finding meaningful mappings between audio and visuals is not easy. Providing the tools and the environment to create mappings, however, leaves a lot of space for experiments allowing each user to go as deep as they wish...
+
 ## Functional and non-functional requirements
 
 A digital audio-reactive video synth needs to meet the following functional requirements: 
