@@ -20,5 +20,8 @@ A digital audio-reactive video synth needs to meet the following functional requ
 - acquire audio data coming from a jack cable
 - map the audio data in a meaningful way to visual parameters (we used FFT in our first release)
 - acquire signals from the control surface that are mapped to visual parameters
+
+While these criteria are essential the product also has to be portable, easy to set up and compact which satisfies the non-functional requirements.
+
 # bzzzbz design objectives
 * Hardware as expressive as possible
