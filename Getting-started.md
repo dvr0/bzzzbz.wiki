@@ -25,6 +25,7 @@ If you want to install package dependencies manually, the list below provides in
 - *OpenGL libraries for graphics generation*: freeglut3, freeglut3-dev, libgl1-mesa-dev, mesa-common-dev, libglew-dev, raspberrypi-kernel-headers
 - *JACK audio for audio acquisition and processing*: jackd2, libjack-jackd2-dev
 - *Xorg windowing system to interface with the display hardware*: xorg
+- *Unit test framework*: libboost-all-dev
 Add the FFT library to your system (original repo: [kiss-fft](https://github.com/berndporr/kiss-fft), credits to Dr. Bernd Porr):
 ```console
 foo@bar:~$ cd kiss-fft
