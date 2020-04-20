@@ -1,5 +1,5 @@
 # Pre-requisites
-**bzzzbz** is a self-contained video-synthesizer prototype that runs on a Raspberry Pi 3B+ with additional custom hardware to interface with external inputs. All the code and the information in this repository is adapted for this specific prototype. Check out the [hadrware](https://github.com/daviderovell0/bzzzbz/wiki/Hardware) section to build your own "box"!
+**bzzzbz** is a self-contained video-synthesizer prototype that runs on a Raspberry Pi 3B+ with additional custom hardware to interface with external inputs. All the code and the information in this repository is adapted for this specific prototype. Check out the [hardware](https://github.com/daviderovell0/bzzzbz/wiki/Hardware) section to build your own "box"!
 
 However, some of the functionalities should also work on most Linux distributions (tested on Ubuntu and Linux Mint) *without* the need of the hardware. You can:
 - Run simple visuals without any control or audio input.
