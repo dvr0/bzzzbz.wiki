@@ -16,5 +16,9 @@ As a musician I want to experiment with the interaction of audio visuals
 ...
 ## Functional and non-functional requirements
 
+A digital audio-reactive visual synth needs to meet the following functional requirements: 
+-acquire audio data coming from a jack cable
+-map the audio data in a meaningful way to visual parameters (we used FFT in our first release)
+-acquire signals from the control surface that are mapped to visual parameters
 # bzzzbz design objectives
 * Hardware as expressive as possible
