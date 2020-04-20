@@ -13,6 +13,6 @@ To gain an insight into the rendering speed a GPIO test pin was set up to change
 
 # Real time response
 
-A similar approach was used to test the latency between the audio and the video, however the pin only changed state after the buffer-swap if a dedicated fft bin was above a certain threshold. This allowed for the investigation of the latency between an audio signal with sharp transients and the rendered frame. We report that the latency was as low as 17 ms (~60FPS) which demonstrates that the implemented fft, audio and SPI threads do not increase latency, suggesting that the most computation demanding process is running shaders
+A similar approach was used to test the latency between the audio and the video, however the pin only changed state after the buffer-swap if a dedicated fft bin was above a certain threshold. This allowed for the investigation of the latency between an audio signal with sharp transients (yellow singal at point a) and the rendered frame (blue signal at point b). We report that the latency was as low as 17 ms (~60FPS) which demonstrates that the implemented fft, audio and SPI threads do not increase latency, suggesting that the most computation demanding process is running shaders
 
 ![](https://github.com/daviderovell0/bzzzbz/blob/release_1.0/media/latencytestbzzzbz.jpg)
