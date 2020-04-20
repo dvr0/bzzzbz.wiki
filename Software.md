@@ -24,11 +24,14 @@ The *main.cpp* program and all the *ex_*.cpp* programs in the `examples/` folder
 - Render the frame: `onDisplay()`
 - Start the rendering loop.
 
-The graphical algorithms are called shaders and are defined externally in `.glsl` files, a language specific to create GPU accelerated graphics. During the `init_resources()` phase the shaders are "read in" by OpenGL and will be used later during the rendering. 
+The graphical algorithms are called shaders and are defined externally in `.glsl` files, a language specific to create GPU accelerated graphics. During the `init_resources()` phase the shaders are "read in" by OpenGL and will be used later during the rendering. Dynamic variables from the main program or the external inputs (audio and control surface) can be bound to the shader so that video parameters can be modified in real-time. The dynamic variables (called *uniforms* in GLSL) binding is operated in the `onIdle()` phase of the rendering loop.
 
+This design choice enables modularity and flexibility by allowing the use of different shaders with the same OpenGL rendering program. 
+
+This level of abstraction allows external users to add their own graphics without having to edit the main program making **bzzzbz** adaptable to the users' needs while maintaining a dynamic response from the external inputs. 
 
 ## Audio Processing
-JACK audio. 
+The incoming audio is processed using JACK audio, a low-latency audio server that interacts with the hardware through the ALSA framework, integrated in the Linux kernel by default. The `AudioProcessing` class 
 ## Control Processing
 
 ## Testing
