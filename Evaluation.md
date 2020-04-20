@@ -8,8 +8,11 @@ To evaluate these criteria an oscilloscope was used and the LatencyTest class wa
 # Stabilty
 
 To gain an insight into the rendering speed a GPIO test pin was set up to change state after the buffers were swapped in the main.cpp by the GLUT library (glutSwapBuffers() function). Measuring the frequency of the signal on the oscilloscope reveales the FPS as the square wave indicated by the blue signal has a frequency matching the FPS as each cycle consists of two frames and two renders. It can be seen on the figure below that an average 30 FPS was measured.
+
 ![](https://github.com/daviderovell0/bzzzbz/blob/release_1.0/media/frequencytestofbzzzbz.jpg)
 
 # Real time response
+
+A similar approach was used to test the latency between the audio and the video, however the pin only changed state after the buffer-swap if a dedicated fft bin was above a certain threshold. This allowed for the investigation of the latency between an audio signal with sharp transients and the rendered frame. We report that the latency was as low as 17 ms (~60FPS) which demonstrates that the implemented fft, audio and SPI threads do not increase latency, suggesting that the most computation demanding process is running shaders
 
 ![](https://github.com/daviderovell0/bzzzbz/blob/release_1.0/media/latencytestbzzzbz.jpg)
