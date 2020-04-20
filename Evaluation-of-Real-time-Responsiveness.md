@@ -8,7 +8,7 @@ To evaluate these criteria an oscilloscope was used and the TestLatency class wa
 
 # Stability
 
-To gain an insight into the rendering speed a GPIO test pin was set up to change state after the buffers were swapped in the main.cpp by the GLUT library (glutSwapBuffers() function). Measuring the frequency of the signal on the oscilloscope corresponds to the frame rate as the square wave indicated by the blue signal has matching frequency as each cycle consists of two frames and two renders. It can be seen on the figure below that an average frame rate of ~30 FPS was measured. This frame rate is the industry-standard for digital video and yields a smooth output, meaning good performance with little stutter as long as frame rate variation is small and no ma.
+To gain an insight into the rendering speed a GPIO test pin was set up to change state after the buffers were swapped in the main.cpp by the GLUT library (glutSwapBuffers() function). Measuring the frequency of the signal on the oscilloscope corresponds to the frame rate as the square wave indicated by the blue signal has matching frequency as each cycle consists of two frames and two renders. It can be seen on the figure below that an average frame rate of ~30 FPS was measured. This frame rate is the industry-standard for digital video and yields a smooth output, meaning good performance with little stutter as long as frame rate variation is small.
 
 ![](https://github.com/daviderovell0/bzzzbz/blob/release_1.0/media/frequencytestofbzzzbz.jpg)
 
