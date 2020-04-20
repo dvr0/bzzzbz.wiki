@@ -1,6 +1,5 @@
 **bzzzbz** 
 # Audiovisuals: context overview
-- Rising popularity, combined arts... 
     Since several open-source products are available (Ardour, PureData) to create music with, 
     you might already be thinking about performing them live, which could well benefit from accompanying visuals. 
     
