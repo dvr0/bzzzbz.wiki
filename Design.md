@@ -1,9 +1,10 @@
 **bzzzbz** 
 # Audiovisuals: context overview
-- Since several open-source products are available (Ardour, PureData) to create music with, 
+- Since several open-source products are available to create music with, 
 you might already be thinking about performing them live, which could well benefit from accompanying visuals. 
-Unfortunately analog video-synths are !very! expensive (LZX) and require quite some time to get started with, hence developing an open-source digital video-synth could enable audio-visual artists to enhance their live acts with minimal investment and effort.
+Unfortunately analog video-synths are !very! expensive and require quite some time to get started with, developing an open-source digital video-synth could enable audio-visual artists to enhance their live acts with minimal investment and effort.
 - Commercial tools: analog vs digital, limited, space for ideas and innovations...
+(Ardour, PureData)(LZX) 
 
 - Possible improvements of an opensource product ...
 
