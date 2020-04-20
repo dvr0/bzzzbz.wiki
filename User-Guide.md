@@ -9,11 +9,11 @@ Audio + Control + OpenGL pulling in shaders.
 
 ## Run the in-repository shaders
 
-There are a number of shader programs (graphics) provided with v1.0, useful to demonstrate the various features of **bzzzbz**. To run these, first run `cmake .` in the main folder which will create all the required Makefiles.
+There are a number of shader programs (graphics) provided with v1.0, useful to demonstrate the various features of **bzzzbz**.
 
 ### Main program
 
-The executable `bz` is created in  by running `make` in the main folder. Running this demonstrates the real-time responsiveness of **bzzzbz** to audio and hands-on control using the shader *cells.glsl* to generate graphics. 
+The executable `bz` is created in  by running `cmake .` then `make` in the main folder. Running this demonstrates the real-time responsiveness of **bzzzbz** to audio and hands-on control using the shader *cells.glsl* to generate graphics. 
 
 ??
 
@@ -32,8 +32,8 @@ With this program you can try out how the graphics respond to audio by running *
 
 #### *Demonstrating:* Control Surface
 
-Version 1.0 of **bzzzbz**
+Our prototype can be controlled with three potentiometers adding an extra layer to the audiovisual performance. To try this out run *ex_SPI* which uses the example shader *wavepatterns.glsl*. Static values can be assigned to the uniforms corresponding to the knobs to simply limit controls or debug the code. This can done in the implementation file.
 
 ## Create your own shader
-Intro to GLSL and ref to technical guides. 
-Experiment with GLSLs
+
+You can create and import your own shaders (or port existing ones) and perform with them. An introduction to OpenGL and GLSL is given [here](https://github.com/daviderovell0/bzzzbz/wiki/About-OpenGL-and-GLSL) with some useful tips about writing your own. 
