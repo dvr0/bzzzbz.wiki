@@ -13,7 +13,7 @@ The board uses decoupling capacitors to protect the analogue inputs and the powe
 
 ![Audio breakout board](https://github.com/daviderovell0/bzzzbz/blob/release_1.0/media/audio_breakout.jpg)
 
-The schematic and PCB files can be found in the hardware folder in the main repository under *wm8731-breakout*.
+The schematic and PCB files for KiCad can be found in the hardware folder in the main repository under *wm8731-breakout*.
 ### Controls interface
 The control interface consists of 3 potentiometers connected to the MCP3008 multi-channel ADC converter. The chip is then connected to the Raspberry Pi via jumper cables, where the values of the incoming potentiometers are read through SPI communication. A schematic of the control breakout board is shown below.  
 ![Controls breakout board](https://github.com/daviderovell0/bzzzbz/media/mcp3008_breakout_schematic.png)
@@ -21,7 +21,7 @@ Due to the current emergency lockdown, the breakout board could not be completed
 
 ![Controls breakout board](https://github.com/daviderovell0/bzzzbz/blob/release_1.0/media/control_breakout.jpg)
 
-The schematic  can be found in the hardware folder in the main repository under *mcp3008-breakout*.
+The schematic file for KiCad can be found in the hardware folder in the main repository under *mcp3008-breakout*.
 ### Connecting everything together
 When all the subsystems are assembled, the connectors on both boards can be connected to the Raspberry Pi header according to the following table using jumper cables:
 | WM8731 pin # | MCP3008 pin # | Raspberry Pi pin |
