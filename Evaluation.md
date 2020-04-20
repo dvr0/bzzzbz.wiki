@@ -7,6 +7,7 @@ To evaluate these criteria an oscilloscope was used and the LatencyTest class wa
 
 # Stabilty
 To gain an insight into the rendering speed a GPIO test pin was set up to change state after the buffers were swapped in the main.cpp by the GLUT library (glutSwapBuffers() function). Measuring the frequency of the signal on the oscilloscope revealed 
+![](https://github.com/daviderovell0/bzzzbz/blob/release_1.0/media/frequencytestofbzzzbz.jpg)
 
 
 
