@@ -6,6 +6,10 @@ This section reports the procedures and the results of the evaluation of the **b
 To evaluate these criteria an oscilloscope was used and the LatencyTest class was utilized that builds on the gpio-sysfs repository made by Bernd Porr. This allows for low-level communication with the GPIO pins on the pi, hence this method introduces negligable latency, however the serial bus can also be used to test the performance with some modification to the code.
 
 # Stabilty
+To gain an insight into the rendering speed a GPIO test pin was set up to change state after the buffers were swapped in the main.cpp by the GLUT library (glutSwapBuffers() function). Measuring the frequency of the signal on the oscilloscope revealed 
+
+
+
 
 # Real time response
 
