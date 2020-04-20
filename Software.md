@@ -1,1 +1,2 @@
-Describe the software subcomponents and routines with the aid of diagrams. We might need to divide this part in multiple pages.
+This section provides a detailed description of the software layer of **bzzzbz**. There are several separate components that fit together to
+[software diagram]
