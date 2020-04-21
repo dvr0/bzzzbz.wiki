@@ -33,7 +33,7 @@ This level of abstraction allows external users to add their own graphics withou
 ## Audio Processing
 The incoming audio is processed using JACK audio, a low-latency audio server that interacts with the hardware through the ALSA API, natively integrated in the Linux kernel. 
 
-The `AudioProcessing` class is used to define methods to start a new JACK client that connects to the JACK server and registers the audio input and output ports on the audio interface connected to the Raspberry Pi. If the client-server initalisation and the ports registration is successful, a `jack_process_callback` is set on a separate thread with real time priority. This thread
+The `AudioProcessing` class is used to define methods to start a new JACK client that connects to the JACK server and registers the audio input and output ports on the audio interface connected to the Raspberry Pi. If the client-server initalisation and the ports registration is successful, a `jack_process_callback` is set on a separate thread with real time priority. This thread is maintained by the The process reads incoming data and processes it based on the `AudioProcessingCallback` that can be set in the function that imports the class. 
 
 ## Control Processing
 
