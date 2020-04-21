@@ -1,9 +1,8 @@
-**bzzzbz** 
-# Audiovisuals: context overview
+ # Audiovisuals: context overview
 - Since several open-source products are available to create music with (Ardour, PureData), 
 you might already be thinking about performing them live, which could well benefit from accompanying visuals. 
 Unfortunately analog video-synths are !very! expensive (LZX) and require quite some time to get started with. Developing an open-source digital video-synth, however, could enable audio-visual artists to enhance their live acts with minimal investment and effort.
-- Relying on programmed visuals allows users to save their patches and easily modify them while also facilitating the implementation of additional creative mapping algorythms such as neural networks and other experimental generative algorythms.
+- Relying on programmed visuals allows users to save their patches and easily modify them while also facilitating the implementation of additional creative mapping algorithms such as neural networks and other experimental generative algorithms.
 
 # Requirement analysis
 
