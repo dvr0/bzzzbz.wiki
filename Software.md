@@ -44,7 +44,7 @@ AudioProcessing thread --> sample0    fft_input_buffer[n] --> runFFT() --> fft_o
                              ..               ^
                            samplen --> buffer[n x sample]
 ``` 
-How and what frequency information is used as video parameter is completely depended on the shader.
+How and what frequency information is used as video parameter is completely dependant on the shader.
 
 
 ## Control Processing
