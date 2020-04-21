@@ -18,7 +18,7 @@ The executable `bz` is created in  by running `cmake .` then `make` in the main 
 ??
 
 ### Example shaders
-..to outline **bzzzbz**. There are a number of examples included that clearly demonstrate the available features and help in understanding our product. To run these, first run `make` in the *./src/examples/* directory which will create the executables. The name of the executable corresponds to that of the implementation file.
+..to outline **bzzzbz**. There are a number of examples included that clearly demonstrate the available features and help in understanding our product. To run these, first run `make` in the `src/examples/` directory which will create the executables. The name of the executable corresponds to that of the implementation file.
 
 #### *Demonstrating:* Graphics
 > Desktop compatible
