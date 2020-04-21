@@ -1,3 +1,4 @@
-- Jack client "hard start"
-- Code flexibility: we should be able to provide out-of-the-box parameters so that user can use those (or a subset) without having to modify the actual program. This concerns binding GLSL uniform and having to use them "actively" in the shader. (this might not be an issue more of an enhancement).
-- Hardware fragility
+Version 1.0 is unstable and currently not ready for production. It should be for test Known issues are outlined below:
+- Jack client "hard start". The JACK client often fails to connect to the server when starting the *bzzzbz* application. This never happened on a desktop computer and it is likely to be related to the Pi limited hardware capabilities. It might be related to JACK client wrong management but it might also be a consequence of the hardware prototype loose connection.
+- Jack client crashes after some time when the program is still running, causing the application to freeze. See above for possible causes.
+- Hardware fragility. The current prototype is developed to demonstrate the functionalities of the product and is not durable nor portable. Significant improvements need to be made in the following versions.
