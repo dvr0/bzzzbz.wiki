@@ -1,24 +1,23 @@
 # An audiovisual performance tool
 **bzzzbz** lets you experiment and play with audio-reactive visuals, giving you the ability of controlling them live, creating your own mappings and patterns for immersive audiovisual performances. The user guide will give you a quick insight on how to run the in-repository shaders (the scripts generating the videos). If you want to know more about audiovisuals and the reasons behind **bzzzbz** check out the [design](https://github.com/daviderovell0/bzzzbz/wiki/Design) specifications page.
 
-## Brief software overview 
-
-Now that the environment is set-up and dependencies are installed (detailed in the [Getting started](https://github.com/daviderovell0/bzzzbz/wiki/Getting-started) page) let us overview the software structure.
-
-Audio + Control + OpenGL pulling in shaders. 
-
 ## Run the in-repository shaders
 
-There are a number of shader programs (graphics) provided with v1.0, useful to demonstrate the various features of **bzzzbz**.
+There are a number of shader programs (graphics) provided with v1.0, useful to demonstrate the various features of **bzzzbz**. Since the Raspberry Pi is (and should be) flashed with the CLI only Raspbian disribution, a windowing surface is needed for rendering which would be automatically provided in a GUI. To create this surface an X Server session needs to be started  to initialise the display. To run any of the following demo programs you will need to edit the `xinit.rc` file found in the `/home/{user}` folder with: 
+```bash
+#for the main
+exec /home/{user}/bzzzbz/src/bz
+#or for the examples
+exec /home/{user}/bzzzbz/src/examples/ex_{name}
+```
+then use `startx` to run the program from the directory where the program is located.
 
 ### Main program
 
 The executable `bz` is created in  by running `cmake .` then `make` in the main folder. Running this demonstrates the real-time responsiveness of **bzzzbz** to audio and hands-on control using the shader *cells.glsl* to generate graphics. 
 
-??
-
 ### Example shaders
-..to outline **bzzzbz**. There are a number of examples included that clearly demonstrate the available features and help in understanding our product. To run these, first run `make` in the `src/examples/` directory which will create the executables. The name of the executable corresponds to that of the implementation file.
+..to outline **bzzzbz**. There are a number of examples included that clearly demonstrate the available features and help in understanding our product. To run these, first run `cmake .` then `make` in the `/src/examples/` directory which will create the executables. The name of the executable corresponds to that of the implementation file.
 
 #### *Demonstrating:* Graphics
 > Desktop compatible
