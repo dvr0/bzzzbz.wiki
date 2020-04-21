@@ -18,7 +18,7 @@ The diagram will be used as a reference for the following sections that will out
 ## Video Processing
 **bzzzbz** uses OpenGL ES 2.0 to generate visuals. OpenGL is the standard cross-platform API for video generation, used in the majority of interactive visuals (such as game development). The OpenGL ES (Embedded System) is optimised for microcontrollers and systems with limited hardware resources. It is therefore suitable for the Raspberry Pi environment. 
 
-The *main.cpp* program and all the *ex_*.cpp* programs in the `examples/` folder use OpenGL functions to:
+The *main.cpp* program and all the *ex_*.cpp programs in the `examples/` folder use OpenGL functions to:
 - Initialise the display window and the graphic algorithms: `init_resources()`.
 - Set up an "update screen" function in between frames: `onIdle()`.
 - Render the frame: `onDisplay()`
