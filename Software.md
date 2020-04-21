@@ -48,6 +48,9 @@ How and what frequency information is used as video parameter is completely depe
 
 
 ## Control Processing
+The MCP3008Comm class implements all methods required to communicate with the MCP3008 ADC via SPI. When the start() command is executed it creates a new data acquisition thread and the run() command performs the readouts by multiplexing between the channels.
+
+In the main.cpp global variables are initialized to contain the values from the readouts to allow OpenGL access it.
 
 # Testing
 The `test/` folder in the main repository contains the unit tests for the `AudioProcessing` and the `MCP3008Comm` classes. This test suites use the BOOST framework to sanity check the classes methods before integration to the main code. The tests are compiled through the main Cmake file. From the main repository folder, run:
