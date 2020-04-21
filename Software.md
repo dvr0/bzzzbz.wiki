@@ -50,3 +50,22 @@ How and what frequency information is used as video parameter is completely depe
 ## Control Processing
 
 # Testing
+The `test/` folder in the main repository contains the unit tests for the `AudioProcessing` and the `MCP3008Comm` classes. This test suites use the BOOST framework to sanity check the classes methods before integration to the main code. The tests are compiled through the main Cmake file. From the main repository folder, run:
+```
+cmake .
+make
+ctest -V
+```
+to execute the unit tests (`-V` to see the output of each individual test.
+
+These tests will be added to a continuous integration pipeline running automatically when creating a new pull request in future releases.
+## Deployment
+This repository contains a simple shell script to quickly deploy the entire repository to the raspberry Pi connected to your computer. 
+
+Ensure that you can ssh into the Pi and add the Raspberry Pi IP address to the `\etc\hosts` file on your local machine. Run:
+```
+sh deploy.sh
+```
+to copy the repository into the `~/test` folder on the Raspberry Pi.
+
+
