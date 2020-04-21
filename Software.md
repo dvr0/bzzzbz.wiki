@@ -31,7 +31,9 @@ This design choice enables modularity and flexibility by allowing the use of dif
 This level of abstraction allows external users to add their own graphics without having to edit the main program making **bzzzbz** adaptable to the users' needs while maintaining a dynamic response from the external inputs. 
 
 ## Audio Processing
-The incoming audio is processed using JACK2 audio, a low-latency audio server that interacts with the hardware through the ALSA API, natively integrated in the Linux kernel. Information on JACK2 can be found in the official github [repository](https://github.com/jackaudio/jack2)
+The incoming audio is processed using JACK2 audio, a low-latency audio server that interacts with the hardware through the ALSA API, natively integrated in the Linux kernel. Information on JACK2 can be found in the official github [repository](https://github.com/jackaudio/jack2).
+
+The **bzzzbz** application runs JACK server with ALSA at 48KHz sampling rate and 1024 frame size. 
 
 The `AudioProcessing` class is used to define methods to start a new JACK client that connects to the JACK server and registers the audio input and output ports on the audio interface connected to the Raspberry Pi. If the client-server initalisation and the ports registration is successful, a `jack_process_callback` is set on a separate thread with real time priority. This thread is maintained by Jack server and is activated only when there is incoming data. The data processing procedure is set via `AudioProcessingCallback` that can be set in the function that imports the class. This pushes the implementation of the audio data process to the end program, making the class flexible for different data processing routines.
 
@@ -50,7 +52,7 @@ How and what frequency information is used as video parameter is completely depe
 ## Control Processing
 The MCP3008Comm class implements all methods required to communicate with the MCP3008 ADC via SPI. When the start() command is executed it creates a new data acquisition thread and the run() command performs the readouts by multiplexing between the channels.
 
-In the main.cpp global variables are initialized to contain the values from the readouts to allow OpenGL access them.
+In the main.cpp global variables are initialized to contain the values from the readouts to allow OpenGL access it.
 
 # Testing
 The `test/` folder in the main repository contains the unit tests for the `AudioProcessing` and the `MCP3008Comm` classes. This test suites use the BOOST framework to sanity check the classes methods before integration to the main code. The tests are compiled through the main Cmake file. From the main repository folder, run:
