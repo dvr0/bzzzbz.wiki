@@ -14,7 +14,7 @@ then use `startx` to run the program from the directory where the program is loc
 
 ### Main program
 
-The executable `bz` is created in  by running `cmake .` then `make` in the main folder. Running this demonstrates the real-time responsiveness of **bzzzbz** to audio and hands-on control using the shader *cells.glsl* to generate graphics. 
+The executable `bz` is created in the `src` folder by running `cmake .` then `make` in the main folder. Running this demonstrates the real-time responsiveness of **bzzzbz** to audio and hands-on control using the shader *cells.glsl* to generate graphics. 
 
 ### Example shaders
 ..to outline **bzzzbz**. There are a number of examples included that clearly demonstrate the available features and help in understanding our product. To run these, first run `cmake .` then `make` in the `/src/examples/` directory which will create the executables. The name of the executable corresponds to that of the implementation file.
