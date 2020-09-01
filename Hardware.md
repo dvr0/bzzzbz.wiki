@@ -32,7 +32,7 @@ When all the subsystems are assembled, the connectors on both boards can be conn
 | 3            | -             | 12               |
 | 4            | -             | 40               |
 | 5            | -             | 35               |
-| 6            | -             | 20               |
+| 6            | -             | 38               |
 | 7            | -             | 35               |
 | 21           | -             | GND              |
 | 22           | -             | GND              |
