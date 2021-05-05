@@ -14,7 +14,7 @@ All the examples and guides in this documentation will refer to the **bzzzbz** p
 Clone this repository in your local environment:
 ```console
 foo@bar:~$ git clone https://github.com/daviderovell0/bzzzbz
-foo@bar:~$ cd bzzzbz/src
+foo@bar:~$ cd bzzzbz
 ```
 A number of packages need to be installed prior installation. The quickest way is through the `dependencies.sh` script in the repository (make sure to delete *raspberrypi-kernel-headers* if running on desktop). Make sure to update the package manager first:
 ```console
@@ -28,7 +28,7 @@ If you want to install package dependencies manually, the list below provides in
 - *Unit test framework*: libboost-all-dev
 Add the FFT library to your system (original repo: [kiss-fft](https://github.com/berndporr/kiss-fft), credits to Dr. Bernd Porr):
 ```console
-foo@bar:~$ cd kiss-fft
+foo@bar:~$ cd src/kiss-fft
 foo@bar:~$ cmake . 
 foo@bar:~$ make
 foo@bar:~$ sudo make install
